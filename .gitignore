@@ -1,0 +1,41 @@
+# ── Secretos / configuración local ──────────────────────────
+.env
+.env.local
+*.env.local
+
+# ── Entorno virtual de Python ───────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Entorno virtual de Python ───────────────────────────────
+.claude
+
+# ── Bytecode / caches de Python ─────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Distribución / build ────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── IDE / editores ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── SO ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs / temporales ───────────────────────────────────────
+*.log
+*.tmp
+
+*.zip

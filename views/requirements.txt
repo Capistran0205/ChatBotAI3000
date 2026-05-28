@@ -1,0 +1,4 @@
+mysql-connector-python==8.3.0
+bcrypt==4.1.2
+python-dotenv==1.0.1
+flet==0.85.0
